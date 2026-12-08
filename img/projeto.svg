@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 375" width="600" height="375">
+  <rect width="600" height="375" fill="#E6F2F0"/>
+  <rect x="150" y="80" width="300" height="200" rx="12" fill="#fff" stroke="#0F766E" stroke-width="3"/>
+  <rect x="150" y="80" width="300" height="34" rx="12" fill="#0F766E" opacity=".2"/>
+  <rect x="180" y="140" width="180" height="14" rx="7" fill="#0F766E" opacity=".45"/>
+  <rect x="180" y="168" width="240" height="10" rx="5" fill="#0F766E" opacity=".25"/>
+  <rect x="180" y="188" width="200" height="10" rx="5" fill="#0F766E" opacity=".25"/>
+  <rect x="180" y="222" width="90" height="30" rx="8" fill="#0F766E" opacity=".6"/>
+  <text x="300" y="330" font-family="Arial, sans-serif" font-size="18" fill="#0B4F4A" text-anchor="middle">Troque por um print do projeto</text>
+</svg>
